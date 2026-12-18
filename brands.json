@@ -1,0 +1,20 @@
+
+{
+  "brands": {
+    "PayPal": "paypal.com",
+    "Vodafone": "vodafone.com.eg",
+    "Orange": "orange.eg",
+    "Etisalat": "etisalat.eg",
+    "WE": "te.eg",
+    "CIB": "cibeg.com",
+    "Banque Misr": "banquemisr.com",
+    "National Bank of Egypt": "nbe.com.eg",
+    "QNB": "qnbalahli.com",
+    "Instapay": "instapay.eg",
+    "Amazon": "amazon.com",
+    "Google": "google.com",
+    "Microsoft": "microsoft.com",
+    "Facebook": "facebook.com",
+    "Apple": "apple.com"
+  }
+}
